@@ -27,6 +27,7 @@ canvas_result = streamlit_drawable_canvas.st_canvas(
     width=280,
     drawing_mode="freedraw",
     key="canvas",
+    return_image_data=True
 )
 
 # 2. Logiken
