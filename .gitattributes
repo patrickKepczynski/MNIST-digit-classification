@@ -1,3 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 best_model_deploy.joblib filter=lfs diff=lfs merge=lfs -text
+
+# Exclude notebook containers from language statistics
+*.ipynb -linguist-detectable
