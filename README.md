@@ -2,7 +2,11 @@
 
 **Handwritten digit recognition with scikit-learn, comparative model evaluation and an interactive Streamlit application.**
 
-![MIT License | Python | scikit-learn | Streamlit | Jupyter](docs/tech-stack.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-Data%20%26%20ML-3776AB)](https://www.python.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-Machine%20Learning-F7931E)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B)](https://mnist-keppa.streamlit.app/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626)](https://jupyter.org/)
 
 [Try the Streamlit app](https://mnist-keppa.streamlit.app/) | [Training notebook](MNIST_ML_model.ipynb) | [Svenska](#svenska)
 
