@@ -215,7 +215,7 @@ The original project code and documentation are provided under the [MIT License]
 
 Projektet jämför Random Forest, Extra Trees och Logistic Regression på 70 000 bilder från MNIST. Två olika pixelrepresentationer utvärderas: gråskala och binariserade pixlar. Extra Trees med binarisering presterade bäst och finjusterades med femfaldig korsvalidering och GridSearchCV.
 
-- **97,24 % accuracy** på den separata testmängden med 14 000 bilder.
+- **97,24 % korrekta klassificeringar** på den separata testmängden med 14 000 bilder.
 - **200 träd** och maximalt träddjup på 30 i den valda modellen.
 - Modellen och skalaren tränades därefter om på hela datasetet inför driftsättning.
 - Streamlit-appen förbehandlar ritade siffror med färginvertering, beskärning, omskalning, masscentrering och binarisering innan prediktion.
